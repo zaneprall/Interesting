@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio website for Zane Prall featuring hiring information, personal projects, Godot development, and contact details."
+    />
+    <title>Zane Prall | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#hire-me" aria-label="Zane Prall home">
+          <span class="brand-mark">ZP</span>
+          <span>Zane Prall</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-tabs">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="primary-tabs" role="tablist" aria-label="Portfolio sections">
+          <a role="tab" class="tab-link active" href="#hire-me">Hire me</a>
+          <a role="tab" class="tab-link" href="#about">About Zane Prall</a>
+          <a role="tab" class="tab-link" href="#projects">Current Personal Projects</a>
+          <a role="tab" class="tab-link" href="#godot">Godot Project</a>
+          <a role="tab" class="tab-link" href="#contact">Contact Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hire-me" class="hero section-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for contract and full-time work</p>
+          <h1>Building secure, practical, and polished technology for real-world teams.</h1>
+          <p class="hero-text">
+            I turn ideas into dependable software, automation, infrastructure, and interactive experiences with a calm,
+            focused engineering process.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Start a conversation</a>
+            <a class="button secondary" href="#projects">View projects</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Highlights">
+          <div>
+            <span class="metric">Docker-ready</span>
+            <p>Deployable as a lightweight container on a VPS.</p>
+          </div>
+          <div>
+            <span class="metric">Dark mode</span>
+            <p>Modern glassmorphism UI designed around a dark theme.</p>
+          </div>
+          <div>
+            <span class="metric">Responsive</span>
+            <p>Fast, accessible layout for desktop, tablet, and mobile.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="section-panel content-grid">
+        <div>
+          <p class="eyebrow">About Zane Prall</p>
+          <h2>Curious builder, problem solver, and systems-minded developer.</h2>
+        </div>
+        <p>
+          Zane Prall is focused on creating useful tools, learning deeply, and shipping projects that blend clean user
+          experiences with reliable technical foundations. This site is ready to customize with a biography, resume
+          links, testimonials, and production contact channels.
+        </p>
+      </section>
+
+      <section id="projects" class="section-panel">
+        <p class="eyebrow">Current Personal Projects</p>
+        <h2>Active areas of exploration</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Automation Toolkit</h3>
+            <p>Scripts and utilities that reduce repetitive admin work and make technical workflows easier to repeat.</p>
+          </article>
+          <article class="card">
+            <h3>VPS Lab</h3>
+            <p>Containerized services, deployment experiments, and infrastructure patterns built for reliable hosting.</p>
+          </article>
+          <article class="card">
+            <h3>Creative Coding</h3>
+            <p>Interactive prototypes and small apps that combine programming, design, and experimentation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="godot" class="section-panel feature-split">
+        <div>
+          <p class="eyebrow">Godot Project</p>
+          <h2>A dedicated space for game development progress.</h2>
+          <p>
+            Share screenshots, devlogs, mechanics, milestones, and playable builds for your Godot project here. The
+            design leaves room for future media embeds, release notes, and download links.
+          </p>
+        </div>
+        <div class="godot-orb" aria-hidden="true">🎮</div>
+      </section>
+
+      <section id="contact" class="section-panel contact-panel">
+        <p class="eyebrow">Contact Me</p>
+        <h2>Ready to build something?</h2>
+        <p>Replace the placeholder email below with your preferred contact address or connect this button to a form service.</p>
+        <a class="button primary" href="mailto:zane@example.com">zane@example.com</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Zane Prall. Built for Docker-powered VPS hosting.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

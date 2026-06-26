@@ -1,0 +1,7 @@
+services:
+  zane-portfolio:
+    build: .
+    container_name: zane-portfolio
+    restart: unless-stopped
+    ports:
+      - "8080:80"
